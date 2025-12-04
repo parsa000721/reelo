@@ -1,0 +1,8 @@
+{
+  "name": "Reelo",
+  "description": "A powerful, web-based video editing platform featuring AI-powered text-to-speech with 50+ languages, extensive template library, and brand kit integration.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
